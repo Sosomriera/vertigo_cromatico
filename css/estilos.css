@@ -1,0 +1,909 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+/* File: styles.css */
+:root {
+  --verde-oscuro: #4F4D1D;
+  --verde-claro: #A08F27;
+  --beige: #F8F8EE;
+  --blanco-calido: #F8F5F0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--beige);
+  color: #333;
+}
+
+.main-container {
+  margin-left: 220px;   /* espacio del sidebar */
+  padding: 0rem;
+}
+
+
+/* Sidebar */
+.sidebar {
+  background-color: var(--verde-claro);
+  width: 220px;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 1rem;
+  color: var(--blanco-calido);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-img {
+  width: 80px;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar h1 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.sidebar nav ul li {
+  margin: 0.5rem 0;
+}
+
+.sidebar nav ul li a {
+  display: flex;
+  flex-direction: column; /* img arriba, texto abajo */
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--blanco-calido);
+  padding: 0.5rem;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: bold;       /* negrita */
+  text-transform: uppercase; /* mayúsculas */
+}
+
+.main-nav li img {
+  width: 60px;
+  height: auto;
+  margin-bottom: 0.3rem;
+}
+
+.sidebar nav ul li a:hover {
+  background-color: var(--verde-oscuro);
+  color: var(--beige);
+}
+
+/* Main content */
+.main-content {
+  margin-left: 220px;
+  flex: 1;
+}
+
+header {
+  text-align: center;
+}
+
+.slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.slider img {
+  width:20%;
+  max-width: 260px;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.titulo-img {
+  max-width: 400px;
+  margin: 1rem auto;
+  display: block;
+}
+
+.hero-bar {
+  background-color: #3c3d0f; 
+  text-align: center;
+  padding: 15px 0; 
+}
+
+/* Texto bienvenida */
+.intro {
+  padding: 6rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  text-align: justify; /* Justifica el texto */
+}
+
+.capital {
+  font-family: 'Playfair Display', serif;
+  font-size: 9.5rem;
+  line-height: 0.6;      /* Un poco más de altura */
+  float: left;
+  display: block;        /* Fuerza que la "E" sea un bloque flotante */
+  margin-right: 1rem;    /* Espacio entre la E y el texto */
+  margin-top: 0.2rem;
+  color: var(--verde-oscuro);
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: var(--verde-claro);
+  color: var(--blanco-calido);
+  text-align: center;
+  padding: 0.5rem;
+}
+
+footer .frase {
+  font-style: italic;
+  text-align: center;     
+  padding-right: 2rem; 
+  padding-left: 2rem; 
+   padding-top: 0.5rem; 
+   padding-bottom: 0.5rem; 
+  font-size: 1rem;     
+}
+
+footer .creditos {
+  font-size: 0.7rem;
+}
+
+/* ==== EL EXPRESIONISMO ==== */
+.expresionismo {
+  background-color: var(--blanco-calido);
+  margin: 2rem;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.expresionismo-header {
+  background-color: var(--verde-oscuro);
+  display: flex;                /* usamos flexbox */
+  justify-content: center;      /* centra horizontalmente */
+  align-items: center;          /* centra verticalmente */
+  padding: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.expresionismo-header img {
+  max-width: 100%;
+  width: 45%;
+  height: auto;
+  display: block;
+  transform: translateX(80px); /* mueve la imagen 20px a la derecha */
+}
+
+.expresionismo-title {
+  max-width: 600px;  
+  width: 100%;        
+  height: auto;       
+}
+
+.expresionismo-content {
+  padding: 2rem;
+   transform: translateX(100px);
+  text-align: justify; / 
+}
+
+.expresionismo-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: 2rem;
+  margin-top: 0;
+  color: var(--verde-oscuro);
+}
+
+.expresionismo-content blockquote {
+  font-style: italic;
+  color: #333;
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid var(--verde-claro);
+}
+
+.expresionismo-content blockquote .autor {
+  font-weight: bold;
+}
+
+.expresionismo-content p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #333;
+  font-size: 1rem;
+  text-align: justify; 
+}
+
+.expresionismo-content h3 {
+  font-weight: bold;
+  color: var(--verde-oscuro);
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+
+.expresionismo-content ul{
+ font-size: 1rem;
+}
+
+.video-section {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.video-section iframe {
+  width: 100%;
+  max-width: 700px; 
+  height: 400px;
+  border: 4px solid var(--verde-oscuro);
+  border-radius: 8px;
+  padding-top: 0rem;
+}
+
+.expresionismo-content {
+  background-color: var(--blanco-calido);
+  margin: 2rem auto;
+  padding: 2rem 4rem;
+  max-width: 900px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.expresionismo-content h3 {
+  font-size: 1.4rem;
+  color: var(--verde-oscuro);
+  margin-bottom: 1rem;
+}
+
+.expresionismo-content p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  text-align: justify; 
+}
+
+.expresionismo-obra {
+  position: relative;
+  margin: 2rem auto;
+  max-width: 1000px;
+  background-color: var(--blanco-calido);
+}
+
+.expresionismo-obra img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+   transform: translateX(110px); 
+}
+
+.expresionismo-obra figcaption {
+  background-color: var(--verde-oscuro);
+  color: var(--blanco-calido);
+  font-size: 0.6rem;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  font-weight: bold;
+   transform: translateX(110px); 
+}
+
+.boton-flotante {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  background-color:#4F4D1D;
+  color: #fffefb;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+  text-align: center;
+  line-height: 40px;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+z-index: 1000;
+cursor: pointer;
+transition: background-color 0.3s ease;
+
+.boton-flotante:hover {
+  background-color:#a1a87f; }
+}
+
+/* ==== GALERÍA ==== */
+
+/* Contenedor general */
+.gallery-container {
+  margin-left: 220px; /* deja espacio para el sidebar */
+  padding: 2rem 2rem 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título */
+.gallery-container h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--verde-oscuro);
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Galería en cuadrícula fija 3x5 */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  grid-template-rows: repeat(5, auto);   /* 5 filas */
+  gap: 2rem; 
+  width: 100%;
+  max-width: 1200px; /* limita el ancho total */
+  justify-items: center; /* centra cada tarjeta en su celda */
+}
+
+/* Cada ítem */
+.gallery-item {
+  background: #f4f4f4;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 320px;
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  margin: 0.5rem 0;
+  font-weight: bold;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+
+
+/* ==== MODAL (ajustado al tamaño original, con texto justificado) ==== */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+}
+
+.modal-content {
+  background: var(--blanco-calido);
+  margin: 5% auto;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 700px;
+  text-align: left;
+  animation: fadeIn 0.4s ease-in-out;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.7;
+  color: #333;
+  position: relative;
+}
+
+/* Imagen */
+.modal-content img {
+  width: 100%;
+  height: auto;
+  margin: 1rem 0 2rem 0;
+  border-radius: 10px;
+  border: 4px solid var(--verde-oscuro);
+}
+
+/* Títulos */
+.modal-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--verde-oscuro);
+  margin-bottom: 1rem;
+  border-left: 6px solid var(--verde-claro);
+  padding-left: 0.8rem;
+}
+
+/* Texto justificado */
+.modal-content p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #444;
+  text-align: justify; /* ✅ ahora todo queda justificado */
+}
+
+/* Botón de cierre */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: var(--verde-oscuro);
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.close:hover {
+  color: var(--verde-claro);
+  transform: scale(1.2);
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+
+/* File: styles.css (agregar al final) */
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem;
+  gap: 2rem;
+}
+
+.contact-info {
+  flex: 1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.info-item .icon {
+  font-size: 1.2rem;
+}
+
+.info-item .icon img {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  margin-top: 0.5px;
+}
+
+/* Redes sociales */
+.social {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.8rem;
+}
+
+.social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #A08F27;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.social a:hover {
+  background-color: var(--verde-oscuro);
+}
+
+.social a img {
+  width: 20px;
+  height: 20px;
+}
+
+/* ==== FORMULARIO ==== */
+.contact-form {
+  flex: 1;
+  background-color: #A08F27;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #fff;
+  max-width: 420px;
+  margin: 0 auto;                       /* centrado */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.contact-form h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;                   /* título centrado */
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form .form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.contact-form .form-row input {
+  flex: 1;                              /* ambos inputs ocupan el mismo ancho */
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--beige);
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;                     /* solo hacia abajo */
+}
+
+/* Botón */
+.contact-form button {
+  margin-top: 1rem;
+  align-self: center;                   /* centrado */
+  background-color: var(--verde-oscuro);
+  border: none;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #333;               /* contraste al pasar */
+}
+
+/* ==== VARIABLES ==== */
+:root {
+  --verde-oscuro: #4F4D1D;
+  --verde-claro:  #A08F27;
+  --blanco-calido:#F8F5F0;
+  --beige:        #F8F8EE;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .contact-form .form-row {
+    flex-direction: column;             /* nombre y apellido apilan en mobile */
+  }
+}
+
+/* ==== ARTISTAS ==== */
+
+/* Contenedor general */
+.gallery-container1 {
+   transform: translateX(80px); 
+  margin-left: 220px; /* deja espacio para el sidebar */
+  padding: 2rem 2rem 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título */
+.gallery-container1 h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--verde-oscuro);
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Galería en cuadrícula fija 3x5 */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  grid-template-rows: repeat(5, auto);   /* 5 filas */
+  gap: 2rem; 
+  width: 100%;
+  max-width: 1200px; /* limita el ancho total */
+  justify-items: center; /* centra cada tarjeta en su celda */
+}
+
+/* Contenedor general */
+.gallery-container1 {
+  margin-left: 220px; /* deja espacio para el sidebar */
+  padding: 2rem 2rem 6rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* Galería en cuadrícula 2x2 */
+.gallery1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  grid-template-rows: repeat(2, auto);   /* 2 filas */
+  gap: 2rem;
+  justify-content: center;  /* centra toda la cuadrícula */
+  align-items: center;      /* centra verticalmente */
+  width: 100%;
+  max-width: 900px;         /* ajusta el ancho máximo */
+  margin: 0 auto;
+}
+
+/* Cada ítem */
+.gallery-item {
+  background: #f4f4f4;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 320px;
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  margin: 0.5rem 0;
+  font-weight: bold;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+/* ==== MODAL (ajustado al tamaño original, con texto justificado) ==== */
+.modal1 {
+  display: none; 
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+}
+
+.modal-content {
+  background: var(--blanco-calido);
+  margin: 5% auto;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 700px;
+  text-align: left;
+  animation: fadeIn 0.4s ease-in-out;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.7;
+  color: #333;
+  position: relative;
+}
+
+/* Imagen */
+.modal-content img {
+  width: 100%;
+  height: auto;
+  margin: 1rem 0 2rem 0;
+  border-radius: 10px;
+  border: 4px solid var(--verde-oscuro);
+}
+
+/* Títulos */
+.modal-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--verde-oscuro);
+  margin-bottom: 1rem;
+  border-left: 6px solid var(--verde-claro);
+  padding-left: 0.8rem;
+}
+
+/* Texto justificado */
+.modal-content p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #444;
+  text-align: justify; /* ✅ ahora todo queda justificado */
+}
+
+/* Botón de cierre */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: var(--verde-oscuro);
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.close:hover {
+  color: var(--verde-claro);
+  transform: scale(1.2);
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Imagen de la obra dentro del modal */
+.modal-content .obra-img {
+  width: 60%;         /* más pequeña */
+  height: auto;
+  display: block;     /* asegura que pueda centrarse */
+  margin: 1.5rem auto;/* centrada y con respiro */
+  border: none;       /* sin borde */
+  box-shadow: none;   /* sin sombra */
+  border-radius: 0;   /* sin esquinas redondeadas */
+}
+
+/* Pie de obra */
+.modal-content .obra-caption {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;        /* gris más suave */
+  font-style: italic; /* estilo diferenciado */
+  margin-bottom: 2rem;
+}
+
+/* ==== ARTES EXPRESIONISTAS ==== */
+.artes-expresionistas {
+   transform: translateX(80px); 
+  margin: 3rem auto;
+  max-width: 1000px;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.artes-expresionistas h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  color: var(--verde-oscuro);
+  align-content: center;
+  margin-bottom: 2rem;
+   transform: translateX(20px); 
+}
+
+.artes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.arte-card {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+}
+
+.arte-card:hover {
+  transform: scale(1.05);
+}
+
+.arte-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.arte-card h3 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(79, 77, 29, 0.8); /* verde oscuro semitransparente */
+  color: #fff;
+  margin: 0;
+  padding: 0.8rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Centrar el último ítem */
+.artes-grid > :last-child {
+  grid-column: span 2;
+  justify-self: center;
+}
+
+/* ==== MODAL2 ==== */
+.modal2 {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.modal2-content {
+  background-color: #fff;
+  margin: 8% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 700px;
+  text-align: justify;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal2-content h2 {
+  color: var(--verde-oscuro);
+  margin-bottom: 1rem;
+}
+
+.close2 {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close2:hover {
+  color: #000;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.95);}
+  to {opacity: 1; transform: scale(1);}
+}
+

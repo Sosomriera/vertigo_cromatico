@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vértigo Cromático</title>
+<link href="css/estilos.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+       <a href="index.html">
+     <img src="imagenes/logo.png" alt="Logo Vértigo Cromático" class="logo-img">
+     </a>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li></li>
+        <li>
+            <a href="expresionismo.html"><img src="imagenes/expresionismo.png"alt="El Expresionismo">
+            El Expresionismo
+        </a></li>
+        <li><a href="artistas.html">
+          <img src="imagenes/artistas.png"alt="Artistas">
+          Artistas
+        </a></li>
+        <li><a href="obras.html">
+          <img src="imagenes/obras.png"alt="Obras destacadas">
+          Obras destacadas
+        </a></li>
+        <li><a href="curiosos.html">
+          <img src="imagenes/curiosos.png"alt="Para curiosos">
+          Para curiosos
+        </a></li>
+        <li><a href="contacto.html">
+          <img src="imagenes/contacto.png"alt="Contacto">
+          Contacto
+        </a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="artistas-container">
+
+      <div class="expresionismo-header" id="top">
+  <img src="imagenes/obras_destacadas.png" alt="Obras Destacadas" class="expresionismo-title">
+</div>
+  
+
+  <main class="gallery-container">
+    
+    <div class="gallery">
+
+      <!-- Ejemplo obra 1 -->
+      <div class="gallery-item" onclick="openModal('obra1')">
+        <img src="imagenes/jesus.png" alt="Obra 1">
+        <p>La crucifixión (1911-1912) </p>
+
+      </div>
+
+      <!-- Ejemplo obra 2 -->
+      <div class="gallery-item" onclick="openModal('obra2')">
+        <img src="imagenes/nena.png" alt="Obra 2">
+        <p>Chica sentada (Fränzi)-(1907)</p>
+      </div>
+
+      <!-- Ejemplo obra 3 -->
+      <div class="gallery-item" onclick="openModal('obra3')">
+        <img src="imagenes/viento.png" alt="Obra 3">
+        <p>La novia del viento (1913-1914)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra4')">
+        <img src="imagenes/kids.png" alt="Obra 4">
+        <p>Los sobrevivientes (1923)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra5')">
+        <img src="imagenes/animales.png" alt="Obra 5">
+        <p>El destino de los animales (1913)</p>
+      </div>
+
+       <div class="gallery-item" onclick="openModal('obra6')">
+        <img src="imagenes/apple.png" alt="Obra 6">
+        <p>Apple Tree (Apfelbaum)-(1913)</p>
+      </div>
+
+        <div class="gallery-item" onclick="openModal('obra7')">
+        <img src="imagenes/calaveras.png" alt="Obra 7">
+        <p>Esqueletos disputando un arenque (1891)</p>
+      </div>
+
+        <div class="gallery-item" onclick="openModal('obra8')">
+        <img src="imagenes/cena.png" alt="Obra 8">
+        <p>La última cena (1909)</p>
+      </div>
+
+        <div class="gallery-item" onclick="openModal('obra9')">
+        <img src="imagenes/mujeres.png" alt="Obra 9">
+        <p>Cinco mujeres en la calle (1913)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra10')">
+        <img src="imagenes/hombre.png" alt="Obra 10">
+        <p>Autorretrato de un artista degenerado (1937)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra11')">
+        <img src="imagenes/tristeza.png" alt="Obra 11">
+        <p>Muerte en la habitación de la enferma (1893)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra12')">
+        <img src="imagenes/intriga.png" alt="Obra 12">
+        <p>La intriga (1890)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra13')">
+        <img src="imagenes/pensamiento.png" alt="Obra 13">
+        <p>Retrato de un hombre (1910)</p>
+      </div>
+
+      <div class="gallery-item" onclick="openModal('obra14')">
+        <img src="imagenes/manchas.png" alt="Obra 14">
+        <p> Number 1A, 1948 (1948)</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Modales -->
+  <div id="obra1" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra1')">&times;</span>
+      <h2>La crucifixión</h2>
+      <img src="imagenes/jesus.png" alt="Obra 1">
+      <p>Nolde, en esta obra, representa la crucifixión de Cristo, pero no de forma realista. Exagera las formas y colores para transmitir emociones profundas. Con los colores intensos y contrastantes (rojos, negros y amarillos) busca crear un efecto dramático y espiritual. 
+En esta, las figuras están distorsionadas, con cuerpos y rasgos alargados, en la búsqueda de reflejar dolor, sufrimiento y tensión.
+Este, bien podemos decir que es un ejemplo de cómo el expresionismo no busca la fidelidad visual, sino transmitir las emociones de ese momento.
+</p>
+<p> Emil Nolde: La crucifixión. 1911-1912. Óleo sobre lienzo. 220 x 579 cm. Fundación Ada y Emil Nolde, Seebüll</p>
+    </div>
+  </div>
+
+  <div id="obra2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra2')">&times;</span>
+      <h2>Chica sentada (Fränzi)</h2>
+      <img src="imagenes/nena.png" alt="Obra 2">
+      <p>La pintura refleja la vida moderna y la espontaneidad infantil, captando la personalidad de la niña, Fränzi Fehrmann, de 10 años, que fue musa de muchos artistas de Die Brücke. Aquí se la ve sentada. Con un estilo sencillo pero expresivo, centrado en su figura más que en el fondo, Kirchner aplica
+        colores arbitrarios y vivos, ya que busca transmitir esa energía y vitalidad juvenil. Además se pueden notar las formas simplificadas y las líneas marcadas que caracterizan al Expresionismo.
+      </p>
+      <p> Ernst Ludwig Kirchner: Chica sentada (Fränzi). 1907. Óleo sobre lienzo. Aproximadamente 120 x 80 cm.</p>
+    </div>
+  </div>
+
+  <div id="obra3" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra3')">&times;</span>
+      <h2>La novia del viento</h2>
+      <img src="imagenes/viento.png" alt="Obra 3">
+      <p>La obra retrata a Alma Mahler, musa y amante de Kokoschka, representada en un abrazo con el propio artista, flotando en un entorno de viento y turbulencia. se dice que el título hace referencia a la energía vital y emocional que envuelve la escena: el viento simboliza pasión, amor y también el caos emocional. El artista buscó reflejar la pasión romántica y la fragilidad emocional.
+      </p>
+<p>Oskar Kokoshka: La diosa del aire o La novia del viento. 1913-1914. Óleo sobre tela. 181 cm × 220 cm.</p>
+    </div>
+  </div>
+
+  <div id="obra4" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra4')">&times;</span>
+      <h2>Los sobrevivientes</h2>
+      <img src="imagenes/kids.png" alt="Obra 4">
+      <p>Esta obra refleja el sufrimiento humano, la pobreza, la guerra y la pérdida, mostrando figuras desgarradas por la vida. Kollwitz, al igual que Munch o Nolde, buscaba comunicar la angustia y el dolor interior, pero su obra está más ligada a la realidad social y la tragedia colectiva, especialmente tras la Primera Guerra Mundial.
+      </p>
+<p>Kathe Kollwitz: Los sobrevivientes. 1923. Litografía con crayón y pincel con técnica de rascado. 62.3 x 47.8 cm.</p>
+    </div>
+  </div>
+
+  <div id="obra5" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra5')">&times;</span>
+      <h2>El destino de los animales</h2>
+      <img src="imagenes/animales.png" alt="Obra 5">
+      <p>El destino de los animales (1913), de Franz Marc, es una de las obras más impactantes del expresionismo alemán y se conserva en el Kunstmuseum de Basilea. El óleo, de gran formato (1,96 × 2,66 m), se presenta como una visión apocalíptica en la que ciervos, caballos, zorros y jabalíes aparecen desgarrados por diagonales de fuego y color,
+        anticipando la violencia de la Primera Guerra Mundial. Marc, cofundador del movimiento Der Blaue Reiter, veía en los animales la pureza espiritual que la humanidad había perdido, y los convirtió en protagonistas de una obra cargada de simbolismo. 
+      En el centro, un ciervo azul se erige como figura sacrificial, rodeado por tonos rojos que representan la materia brutal y destructiva, en contraste con el azul espiritual y el amarillo vital que empleaba en su paleta simbólica. En la parte posterior del lienzo, el pintor escribió: “Y todo ser está inflamado de sufrimiento”, frase que
+      acentúa el carácter trágico de la composición. El cuadro, titulado originalmente en una acuarela preparatoria como “Los árboles muestran sus anillos; los animales sus venas”, sufrió un incendio tras la muerte de Marc, perdiendo gran parte de su superficie,
+      pero fue restaurado en 1919 por su amigo Paul Klee, quien incorporó un tinte parduzco que aún distingue visualmente el área reparada. Considerada en su momento “arte degenerado” por el nazismo, la pintura fue rescatada por la ciudad de Basilea en 1939. Así, entre llamas cromáticas y diagonales tensas, la obra se erige como un canto trágico a la fragilidad de la vida y a la comunión entre el destino humano y animal.
+      </p>
+<p>Franz Marc: El destino de los animales. 1913. Óleo sobre tela. 1,96 m x 2,66 m. Kunstmuseum, Basel.</p>
+    </div>
+  </div>
+
+   <div id="obra6" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra6')">&times;</span>
+      <h2>Apple Tree (Apfelbaum)</h2>
+      <img src="imagenes/apple.png" alt="Obra 6">
+      <p>La obra “Apple Tree (Apfelbaum) (plate, folio 39) from Klänge (Sounds)”, realizada por Wassily Kandinsky en 1913, se inscribe en la vanguardia del Expresionismo alemán, particularmente en el círculo de Der Blaue Reiter, movimiento que él mismo cofundó. Este trabajo forma parte del libro ilustrado Klänge (Sonidos, 1913), donde Kandinsky combinó xilografías con textos poéticos de carácter abstracto y lírico.
+        Es un ejemplo claro de su búsqueda por la síntesis de las artes (música, literatura y pintura) y del tránsito hacia la abstracción. En “Apple Tree”, el motivo natural se convierte en un símbolo espiritual y subjetivo, simplificado en formas esenciales y cargado de resonancias emocionales, anticipando así su tránsito hacia la abstracción lírica, donde el arte ya no describe la realidad visible, sino que busca evocar lo invisible y lo profundo del alma.
+      </p>
+<p>Apple Tree (Apfelbaum) (plate, folio 39) from Klänge (Sounds)</p>
+    </div>
+  </div>
+
+  <div id="obra7" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra7')">&times;</span>
+      <h2>Esqueletos disputando un arenque</h2>
+      <img src="imagenes/calaveras.png" alt="Obra 7">
+      <p>Esta obra, “Esqueletos disputando un arenque” (1891), de James Ensor, es una pintura al óleo de pequeño formato (16 x 21,5 cm), conservada en el Museo Real de Bellas Artes de Bruselas. En ella, el artista belga despliega su característico lenguaje satírico y grotesco: dos esqueletos aparecen enfrentados, luchando por un simple arenque, mientras
+        el ambiente se llena de una tensión macabra y absurda. Ensor, conocido por su crítica mordaz a la sociedad burguesa de su tiempo, utiliza la iconografía de la muerte —los esqueletos— no como mero símbolo de finitud, sino como espejo deformado de la avaricia, el egoísmo y la decadencia humana.
+La obra se inscribe dentro del Simbolismo, pero también anticipa rasgos del Expresionismo, por el dramatismo en el trazo y la intensidad psicológica que transmite. El uso de esqueletos, máscaras y escenas carnavalescas fue recurrente en su producción, funcionando como metáforas visuales que desnudan
+la hipocresía y lo grotesco de la vida social. En este caso, la disputa por un alimento ínfimo como un arenque acentúa el tono satírico, pues retrata la condición humana reducida a lo ridículo y lo desesperado, todo bajo un clima de humor negro que hace de Ensor una figura singular y adelantada a su tiempo.
+</p>
+<p>Ensor: Esqueletos disputando un arenque. 1891. Óleo sobre lienzo. 16 x 21,5 cm. Museo Real de Bellas Artes, Bruselas (Bélgica).
+</p>
+    </div>
+  </div>
+
+<div id="obra8" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra8')">&times;</span>
+      <h2>La última cena</h2>
+      <img src="imagenes/cena.png" alt="Obra 8">
+      <p>En este óleo sobre lienzo, Nolde representa a Cristo y los apóstoles en el momento de la institución de la Eucaristía. No sigue la tradición renacentista de la perspectiva ni la idealización de los cuerpos, sino que apuesta por la fuerza de lo espiritual a través del color: un
+        rojo intenso que envuelve la escena como un fuego, contrastado con el resplandor dorado y blanco en el rostro de Cristo, que aparece como centro absoluto.
+Las figuras son casi primitivas en su trazo: rostros toscos, ojos desorbitados, gestos tensos y manos que se aferran al pan y al cáliz. Todo esto subraya la intensidad emocional del momento. Nolde quería transmitir no la belleza externa, sino la vivencia interior de un instante sagrado.
+Hay algo muy interesante: Nolde, aunque luego tendría tensiones con la Iglesia institucional, sentía una fuerte atracción por los relatos bíblicos, y esta pintura refleja su convicción de que el arte podía ser un vehículo de fe. Su “Última Cena” no es solemne ni equilibrada como la de
+Leonardo; es más bien un torbellino místico, casi visionario, donde el espectador se siente arrastrado a participar de ese Banquete de salvación.
+</p>
+<p>Emil Nolde: La última cena. 1909. Óleo sobre lienzo. 86 x 107 cm. Niedersächsisches Landesmuseum, Hannover (Alemania).
+</p>
+    </div>
+  </div>
+
+<div id="obra9" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra9')">&times;</span>
+      <h2>Cinco mujeres en la calle</h2>
+      <img src="imagenes/mujeres.png" alt="Obra 9">
+      <p>Esta pintura es una de las más emblemáticas del expresionismo alemán y una de las obras más representativas de la serie de Kirchner sobre la vida urbana
+        moderna. En ella, cinco mujeres con atuendos llamativos y posturas rígidas caminan por una calle de Berlín, transmitiendo una sensación de alienación y tensión.
+        La paleta cromática vibrante, las formas angulosas y las pinceladas enérgicas reflejan la influencia de movimientos como el cubismo y el futurismo, fusionados con
+        la sensibilidad emocional del expresionismo. La obra captura la atmósfera de la ciudad antes de la Primera Guerra Mundial, mostrando una crítica a la superficialidad y
+        la decadencia de la sociedad urbana de la época. Actualmente, la pintura se conserva en el Museo Wallraf-Richartz de Colonia, Alemania.
+</p>
+<p>Ernst Ludwig Kirchner: Cinco mujeres en la calle. 1913. Óleo sobre lienzo. 120 × 90 cm. Museo Wallraf-Richartz, Colonia (Alemania).
+</p>
+    </div>
+  </div>
+
+<div id="obra10" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra10')">&times;</span>
+      <h2>Autorretrato de un artista degenerado</h2>
+      <img src="imagenes/hombre.png" alt="Obra 10">
+      <p>Esta obra fue pintada en respuesta a la exposición nazi de "Arte degenerado" de 1937, que incluyó ocho de sus pinturas. Kokoschka, al enterarse de la inclusión de su obra en dicha muestra,
+        creó este autorretrato como una declaración de desafío y resistencia. En el cuadro, se representa a sí mismo con una expresión desafiante, sosteniendo una paleta y pinceles, mientras que en el fondo se observan un cazador y un ciervo, símbolos de huida y persecución.
+El término "arte degenerado" fue utilizado por el régimen nazi para describir el arte moderno y justificar su exclusión de los museos. Kokoschka, al titular su obra de esta manera, se apropió de la etiqueta impuesta por el régimen, transformándola en un símbolo de resistencia
+y afirmación de su identidad artística. Este autorretrato no solo refleja su postura frente a la censura, sino también su compromiso con la libertad creativa y su rechazo a las imposiciones ideológicas del momento.
+</p>
+<p>Oskar Kokoschka: Autorretrato de un artista degenerado. 1937. Óleo sobre lienzo. 110 x 85 cm. Scottish National Gallery, Edimburgo (Reino Unido).
+</p>
+    </div>
+  </div>
+
+  <div id="obra11" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra11')">&times;</span>
+      <h2>Muerte en la habitación de la enferma</h2>
+      <img src="imagenes/tristeza.png" alt="Obra 11">
+      <p>Esta obra fue pintada en respuesta a la exposición nazi de "Arte degenerado" de 1937, que incluyó ocho de sus pinturas. Kokoschka, al enterarse de la inclusión de su obra en dicha muestra,
+        creó este autorretrato como una declaración de desafío y resistencia. En el cuadro, se representa a sí mismo con una expresión desafiante, sosteniendo una paleta y pinceles, mientras que en el fondo se observan un cazador y un ciervo, símbolos de huida y persecución.
+El término "arte degenerado" fue utilizado por el régimen nazi para describir el arte moderno y justificar su exclusión de los museos. Kokoschka, al titular su obra de esta manera, se apropió de la
+etiqueta impuesta por el régimen, transformándola en un símbolo de resistencia y afirmación de su identidad artística. Este autorretrato no solo refleja su postura frente a la censura, sino también su compromiso con la libertad creativa y su rechazo a las imposiciones ideológicas del momento.
+</p>
+<p>Munch: Muerte en la habitación de la enferma. 1893. Óleo sobre lienzo. 134 x 160 cm. Nasjonalmuseet, Oslo (Noruega).
+</p>
+    </div>
+  </div>
+
+   <div id="obra12" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra12')">&times;</span>
+      <h2>La intriga</h2>
+      <img src="imagenes/intriga.png" alt="Obra 12">
+      <p>"La intriga" es una obra del pintor belga James Ensor, creada en 1890 con óleo sobre lienzo. Este cuadro es un ejemplo clave del estilo singular del artista,
+        caracterizado por su crítica mordaz a la sociedad a través de figuras grotescas, a menudo representadas con máscaras. La pintura muestra a un grupo de personas
+        apiñadas en una composición claustrofóbica, con rostros caricaturescos y expresiones que transmiten una sensación de malicia, hipocresía y falsedad. Las máscaras
+        y los rostros distorsionados actúan como una metáfora de las fachadas que las personas presentan en sociedad. Con una paleta de colores vibrantes y pinceladas cargadas
+        de textura, Ensor crea una atmósfera de tensión y burla, que convierte a esta obra en una de sus más representativas de su crítica social y su fascinación por lo grotesco y lo carnavalesco.
+      </p>
+<p>Ensor: La intriga. 1890. Óleo sobre lienzo. 97 x 108 cm. Museo Real de Bellas Artes, Amberes (Bélgica).
+</p>
+    </div>
+  </div>
+
+  <div id="obra13" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra13')">&times;</span>
+      <h2>Retrato de un hombre</h2>
+      <img src="imagenes/pensamiento.png" alt="Obra 13">
+      <p>"Retrato de un hombre" de Erich Heckel es una obra fundamental del expresionismo alemán, pintada en 1910. El cuadro, cuyo título original en alemán es Bildnis eines Mannes,
+        es un retrato del también artista y compañero de grupo de Heckel, Ernst Ludwig Kirchner. La pintura es un ejemplo perfecto del estilo del grupo Die Brücke (El Puente), al que
+        ambos pertenecían. Heckel no busca una representación realista, sino una exploración psicológica del retratado a través de una paleta de colores intensa y poco natural. El rostro
+        del hombre está pintado en un verde vibrante, con rasgos angulosos y una mirada penetrante y melancólica, transmitiendo una profunda sensación de ansiedad y malestar interior. A través
+        de la distorsión de la forma y el uso expresivo del color, la obra refleja el objetivo de los expresionistas de transmitir una experiencia emocional y subjetiva por encima de la simple apariencia física.
+      </p>
+<p>Heckel: Retrato de un hombre. 1910. Xilografía. 37,1 x 32,7 cm. Staatliche Museen zu Berlin, Berlín (Alemania).</p>
+    </div>
+  </div>
+
+  <div id="obra14" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('obra14')">&times;</span>
+      <h2>Pollock: Number 1A, 1948</h2>
+      <img src="imagenes/manchas.png" alt="Obra 14">
+      <p>Esta obra es un cuadro de Jackson Pollock titulado "Number 1A, 1948". Es una de las piezas más emblemáticas del artista y un hito del Expresionismo Abstracto. Pintada en 1948,
+        esta obra fue creada usando la técnica de dripping o goteo, en la que Pollock vertía, salpicaba y goteaba pintura de esmalte y óleo directamente sobre un lienzo colocado en el
+        suelo. El cuadro carece de un punto focal o una composición tradicional, en su lugar, la densa red de líneas entrelazadas de diferentes colores (negro, blanco, plateado y algo
+        de azul) crea una textura visual compleja y una sensación de movimiento dinámico. La obra representa un rechazo radical de la figuración y la representación, centrándose en el
+        acto físico de la pintura en sí mismo y la energía del artista.
+      </p>
+<p>Pollock: Number 1A, 1948. 1948. Óleo, esmalte y pintura de aluminio sobre lienzo. 172.7 x 264.2 cm. Museo de Arte Moderno (MoMA), Nueva York (Estados Unidos).</p>
+    </div>
+  </div>
+
+  <div class="main-container">
+  <footer>
+      <p class="frase">“Explorar la emoción humana a través del color, la forma y la intensidad es el alma del expresionismo. Este espacio nace para acercarte a sus artistas, obras y legado.”</p>
+      <p class="creditos">© 2025 Expresionismo Web. Todos los derechos reservados.</p>
+    </footer>
+    </div>
+  </main>
+
+  <!-- Vincular JS -->
+  <script src="js/galeria.js"></script>
+</body>
+</html>

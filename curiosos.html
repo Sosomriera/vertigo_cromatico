@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vértigo Cromático</title>
+<link href="css/estilos.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+       <a href="index.html">
+     <img src="imagenes/logo.png" alt="Logo Vértigo Cromático" class="logo-img">
+     </a>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li></li>
+        <li>
+            <a href="expresionismo.html"><img src="imagenes/expresionismo.png"alt="El Expresionismo">
+            El Expresionismo
+        </a></li>
+        <li><a href="artistas.html">
+          <img src="imagenes/artistas.png"alt="Artistas">
+          Artistas
+        </a></li>
+        <li><a href="obras.html">
+          <img src="imagenes/obras.png"alt="Obras destacadas">
+          Obras destacadas
+        </a></li>
+        <li><a href="curiosos.html">
+          <img src="imagenes/curiosos.png"alt="Para curiosos">
+          Para curiosos
+        </a></li>
+        <li><a href="contacto.html">
+          <img src="imagenes/contacto.png"alt="Contacto">
+          Contacto
+        </a></li>
+      </ul>
+    </nav>
+  </aside>
+
+   <main class="artistas-container">
+
+      <div class="expresionismo-header" id="top">
+    <img src="imagenes/para_curiosos.png" alt="El Expresionismo" class="expresionismo-title">
+</div>
+
+ <section id="artes-expresionistas" class="artes-expresionistas">
+  <h2>Otras artes expresionistas</h2>
+
+  <div class="artes-grid">
+    <!-- Escultura -->
+    <div class="arte-card" onclick="openModal2('escultura')">
+      <img src="imagenes/escultura.jpg" alt="Escultura expresionista">
+      <h3>Escultura</h3>
+    </div>
+
+    <!-- Poesía -->
+    <div class="arte-card" onclick="openModal2('poesia')">
+      <img src="imagenes/poesia.jpg" alt="Poesía expresionista">
+      <h3>Poesía</h3>
+    </div>
+
+    <!-- Teatro -->
+    <div class="arte-card" onclick="openModal2('teatro')">
+      <img src="imagenes/teatro.jpg" alt="Teatro expresionista">
+      <h3>Teatro</h3>
+    </div>
+
+    <!-- Cine -->
+    <div class="arte-card" onclick="openModal2('cine')">
+      <img src="imagenes/cine.jpg" alt="Cine expresionista">
+      <h3>Cine</h3>
+    </div>
+
+    <!-- Arquitectura -->
+    <div class="arte-card" onclick="openModal2('arquitectura')">
+      <img src="imagenes/arquitectura.jpeg" alt="Arquitectura expresionista">
+      <h3>Arquitectura</h3>
+    </div>
+  </div>
+</section>
+
+<!-- === MODALES === -->
+<div id="escultura" class="modal2">
+  <div class="modal2-content">
+    <span class="close2" onclick="closeModal2('escultura')">&times;</span>
+    <h2>Escultura</h2>
+    <p>
+      La escultura expresionista no presentó un estilo uniforme; cada artista desarrolló una aproximación personal para plasmar las distorsiones y emociones propias del movimiento. Muchas obras exploran el sufrimiento y la ansiedad del ser humano mediante
+      figuras deliberadamente deformadas o estilizadas. Por ejemplo, el escultor Wilhelm Lehmbruck es conocido por sus figuras humanas alargadas y desnudos estilizados que expresan desesperación, resignación, éxtasis o locura. Asimismo, Ernst Barlach reflejó
+      el miedo, la angustia y el horror de la posguerra tallando en madera o fundiendo en bronce formas angulosas y anatomías alejadas del naturalismo, creando una nueva realidad emocional en lugar de imitar la realidad objetiva.
+    </p>
+  </div>
+</div>
+
+<div id="poesia" class="modal2">
+  <div class="modal2-content">
+    <span class="close2" onclick="closeModal2('poesia')">&times;</span>
+    <h2>Poesía</h2>
+    <p>
+      La poesía expresionista floreció en la década de 1910 en Alemania, rompiendo con la lírica tradicional mediante una estética que abrazaba lo grotesco, lo deforme, lo oscuro y apocalíptico como nuevas formas de expresión.
+Sus temas se centraron en la experiencia moderna y existencial: la vida urbana alienante, la soledad, la locura, la incomunicación, la angustia ante el vacío, la enfermedad, la muerte y la premonición de una guerra inminente fueron motivos recurrentes.
+En lo formal, estos poetas buscaron un lenguaje conciso y desgarrado, anteponiendo la fuerza expresiva a las reglas clásicas; a veces mantenían metros y rimas tradicionales (como el soneto), pero con frecuencia experimentaban con verso libre y sintaxis fracturada para liberar la palabra.
+Entre los principales poetas expresionistas destacaron Georg Trakl y Gottfried Benn, junto a otros como Else Lasker-Schüler, Georg Heym o August Stramm, cuyos versos capturaron el tono profético y visceral del movimiento.
+    </p>
+  </div>
+</div>
+
+<div id="teatro" class="modal2">
+  <div class="modal2-content">
+    <span class="close2" onclick="closeModal2('teatro')">&times;</span>
+    <h2>Teatro</h2>
+    <p>
+      El teatro expresionista surgió en Alemania como reacción al naturalismo, renunciando a la representación realista del mundo exterior para reflejar en escena la esencia interna de la realidad humana desde una visión subjetiva e idealizada.
+Los dramaturgos expresionistas presentaban personajes arquetípicos (padre, madre, soldado, mendigo, etc.), sin psicología individual compleja, a modo de símbolos que encarnaban conflictos existenciales y sociales más universales.
+La puesta en escena buscaba una atmósfera de introspección y exploración psicológica: se otorgó especial importancia a la iluminación y el color, a los decorados simbólicamente distorsionados, e incluso se incorporó música y proyecciones cinematográficas para potenciar el impacto emocional de la obra.
+Autores como Georg Kaiser o Ernst Toller llevaron a las tablas esta nueva forma de dramaturgia, mientras que directores como Max Reinhardt revolucionaron la escenografía y la dirección escénica con recursos técnicos audaces, integrando al espectador en la experiencia expresionista.
+    </p>
+  </div>
+</div>
+
+<div id="cine" class="modal2">
+  <div class="modal2-content">
+    <span class="close2" onclick="closeModal2('cine')">&times;</span>
+    <h2>Cine</h2>
+    <p>
+      El cine expresionista alemán de los años 1920 revolucionó la narración cinematográfica al enfatizar la expresión subjetiva y emocional por encima de la representación objetiva de la realidad.
+Sus películas se distinguen por decorados artificiales y escenografías deformadas, con perspectivas oblicuas y sombras pintadas, un uso dramático de la iluminación contrastada y actuaciones casi teatrales que exageraban las emociones.
+Obras emblemáticas como El gabinete del Dr. Caligari (1920) de Robert Wiene emplearon estos recursos visuales –decorados tortuosos, ángulos de cámara inusuales, claroscuros extremos– para externar la psicología tormentosa de sus personajes y tramas. Aunque el apogeo del expresionismo en cine fue breve,
+su influencia fue profunda: muchos cineastas alemanes (como Fritz Lang o F. W. Murnau) llevaron este estilo a Hollywood tras la Primera Guerra Mundial, sentando las bases estéticas del cine negro y el cine de terror en décadas posteriores.
+    </p>
+  </div>
+</div>
+
+<div id="arquitectura" class="modal2">
+  <div class="modal2-content">
+    <span class="close2" onclick="closeModal2('arquitectura')">&times;</span>
+    <h2>Arquitectura</h2>
+    <p>
+      La arquitectura expresionista fue un movimiento arquitectónico que se desarrolló en Europa durante las primeras décadas del sigloXX, en paralelo al movimiento pictórico del expresionismo. Se caracteriza por
+      la distorsión de las formas, la fragmentación y la búsqueda de expresar emociones intensas a través de las estructuras, alejándose de la mímesis tradicional. Los arquitectos expresionistas exploraron formas
+      visionarias empleando nuevos materiales (hormigón, acero, vidrio) y a menudo plasmaron perspectivas utópicas influenciadas por el contexto de entreguerras. Un ejemplo icónico es la Torre Einstein de Erich Mendelsohn
+      en Potsdam, un observatorio solar cuya silueta orgánica y dramática se considera emblemática de esta tendencia arquitectónica.
+    </p>
+  </div>
+</div>
+
+  </main>
+
+  <div class="main-container">
+  <footer>
+      <p class="frase">“Explorar la emoción humana a través del color, la forma y la intensidad es el alma del expresionismo. Este espacio nace para acercarte a sus artistas, obras y legado.”</p>
+      <p class="creditos">© 2025 Expresionismo Web. Todos los derechos reservados.</p>
+    </footer>
+    </div>
+
+  <script src="js/galeria.js"></script>
+ </body>
+</html>

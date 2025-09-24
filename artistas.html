@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vértigo Cromático</title>
+  <link href="css/estilos.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <a href="index.html">
+        <img src="imagenes/logo.png" alt="Logo Vértigo Cromático" class="logo-img">
+      </a>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li>
+          <a href="expresionismo.html">
+            <img src="imagenes/expresionismo.png" alt="El Expresionismo">
+            El Expresionismo
+          </a>
+        </li>
+        <li>
+          <a href="artistas.html">
+            <img src="imagenes/artistas.png" alt="Artistas">
+            Artistas
+          </a>
+        </li>
+        <li>
+          <a href="obras.html">
+            <img src="imagenes/obras.png" alt="Obras destacadas">
+            Obras destacadas
+          </a>
+        </li>
+        <li>
+          <a href="curiosos.html">
+            <img src="imagenes/curiosos.png" alt="Para curiosos">
+            Para curiosos
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html">
+            <img src="imagenes/contacto.png" alt="Contacto">
+            Contacto
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Contenido principal -->
+   <main class="artistas-container">
+
+      <div class="expresionismo-header" id="top">
+  <img src="imagenes/artistas_page.png" alt="Artistas" class="expresionismo-title">
+</div>
+
+<main class="gallery-container1">
+  <div class="gallery1">
+
+    <!-- Ejemplo obra 1 -->
+    <div class="gallery-item" onclick="openModal('artista1')">
+      <img src="imagenes/Munch.png" alt="Artista 1">
+      <p>Edvard Munch</p>
+    </div>
+
+    <!-- Ejemplo obra 2 -->
+    <div class="gallery-item" onclick="openModal('artista2')">
+      <img src="imagenes/Kirchner.png" alt="Artista 2">
+      <p>Ernst Ludwig Kirchner</p>
+    </div>
+
+    <!-- Ejemplo obra 3 -->
+    <div class="gallery-item" onclick="openModal('artista3')">
+      <img src="imagenes/Kandinsky.png" alt="Artista 3">
+      <p>Vasili Kandinsky</p>
+    </div>
+
+    <!-- Ejemplo obra 4 -->
+    <div class="gallery-item" onclick="openModal('artista4')">
+      <img src="imagenes/Marc.png" alt="Artista 4">
+      <p>Franz Marc</p>
+    </div>
+
+
+<!-- Modales -->
+  <div id="artista1" class="modal1">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('artista1')">&times;</span>
+      <h2>Edvard Munch (1863–1944)</h2>
+      <img src="imagenes/Munch.png" alt="Artista 1">
+      <p>Edvard Munch fue un pintor noruego, considerado el precursor del Expresionismo, al que tanto le atraían los temas oscuros y desgarradores.
+        Se lo conoce como el pintor de la angustia, del miedo, de la enfermedad y de la muerte, porque supo dar forma plástica a esas emociones sombrías que lo acompañaron desde su infancia.
+        Nació en Løten, Noruega, y su vida estuvo marcada por la tragedia: perdió a varios familiares a causa de la tuberculosis y creció
+        bajo la figura de un padre severo y profundamente religioso, lo que lo hizo convivir desde niño con el dolor, la soledad y la culpa.
+      Inició la carrera de ingeniería, pero pronto la abandonó para entregarse al arte, inspirado por el simbolismo de Gauguin. Su estilo, muy personal y expresivo, se alejaba del naturalismo para
+      adentrarse en lo subjetivo. No buscaba reproducir la apariencia de la realidad, sino explorar la vida interior del hombre moderno. Él mismo afirmaba: «Del mismo modo que Leonardo da Vinci había
+      estudiado la anatomía humana y diseccionado cuerpos, yo intento diseccionar almas». Y esa disección de las emociones se plasmó en temas como la soledad, la angustia, la ansiedad, la muerte y el erotismo, elementos inseparables para Munch de la existencia humana.
+A diferencia del impresionismo, que exaltaba la luz y lo cotidiano, Munch recurrió a colores intensos, contrastes violentos y formas distorsionadas para transmitir la tormenta emocional que llevaba dentro. 
+En cierto sentido, para él esa crudeza también era belleza, porque reflejaba la verdad del sufrimiento existencial. Paralelamente, su vida estuvo atravesada por la depresión, el alcoholismo y largas temporadas de soledad. 
+Incluso debió ingresar en un sanatorio, pero esas crisis no apagaron su creatividad: dejó un legado monumental de más de 1.000 cuadros, 15.400 grabados y más de 4.500 dibujos y acuarelas.
+Su obra más famosa, El grito (1893), se convirtió en un ícono universal de la desesperación existencial y en una de las imágenes más reconocibles del arte moderno. Tan célebre fue, que sufrió varios robos: en 1994 desapareció durante ocho semanas, y en 2004 volvió a ser
+sustraída y fue recuperada dos años después. A pesar de su vida convulsa y de haber muerto completamente solo,
+Munch alcanzó en vida el reconocimiento como el mayor pintor noruego y uno de los artistas más influyentes del siglo XX. En su obra, la angustia del hombre moderno encontró un espejo, y el arte, una manera de sobrevivir al abismo interior.
+      </p>
+      <img src="imagenes/grito.png" alt="El grito" class="obra-img">
+<p class="obra-caption">El grito – Edvard Munch (1893)</p>
+    </div>
+  </div>
+
+
+
+
+<div id="artista2" class="modal1">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('artista2')">&times;</span>
+      <h2>Ernst Ludwig Kirchner (1880–1938)</h2>
+      <img src="imagenes/Kirchner.png" alt="Artista 2">
+      <p>
+Ernst Ludwig Kirchner fue uno de los padres del expresionismo alemán y cofundador del grupo Die Brücke (El Puente) en 1905, una de las primeras vanguardias artísticas del siglo XX que buscaba
+romper con el academicismo y abrir un camino hacia nuevas formas de expresión. Aunque se formó como arquitecto, su descubrimiento de la xilografía y su admiración por el arte primitivo y la
+pintura de Van Gogh lo llevaron a desarrollar un estilo muy personal, marcado por la simplificación formal, la autonomía del color y una crudeza que rozaba lo “feo”, entendida como culto a la
+subjetividad. Sus pinceladas gruesas y los contornos duros recordaban las incisiones de la madera, creando composiciones bidimensionales de gran fuerza expresiva.
+Comenzó con paisajes, pero pronto se volcó en la figura humana, en escenas urbanas y nocturnas de Berlín donde retrató con intensidad a bailarinas, músicos de cabaret, prostitutas y personajes
+marginales, reflejando la alienación, el caos y la sordidez de la vida moderna.
+Tras combatir en la Primera Guerra Mundial, su salud física y mental se deterioró gravemente y sufrió un colapso nervioso. Con la llegada del nazismo, su obra fue declarada “arte degenerado” y
+muchas de sus piezas fueron confiscadas, lo que profundizó su depresión. Finalmente, en 1938, incapaz de sobrellevar su situación, se quitó la vida en Suiza, como su admirado Van Gogh. A pesar
+de su trágico final, su legado en el expresionismo es incuestionable, y obras como Chica sentada, retrato de Fränzi —musa recurrente de Die Brücke—, testimonian su capacidad de transformar el
+dolor y la marginalidad en imágenes de gran potencia estética.
+ </p>
+<img src="imagenes/soldado.png" alt="Retrato del oficial y la mujer desnuda" class="obra-img">
+<p class="obra-caption">Retrato del oficial y la mujer desnuda – Ernst Ludwig Kirchner (1915)</p>
+    </div>
+  </div>
+
+
+ <div id="artista3" class="modal1">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('artista3')">&times;</span>
+      <h2>Vasili Kandinsky (1866–1944)</h2>
+      <img src="imagenes/Kandinsky.png" alt="Artista 3">
+      <p>Wassily Kandinsky, nacido en Moscú en 1866, fue un pionero del arte abstracto y una de las figuras más influyentes de las vanguardias del siglo XX. Tras estudiar derecho y economía,
+        decidió dedicarse al arte al quedar profundamente impresionado por la fuerza expresiva de los cuadros de Monet y por la música de Wagner, que lo convencieron de que la pintura podía
+        aspirar a la misma espiritualidad que la música.
+        En Alemania se convirtió en líder del grupo Der Blaue Reiter, junto a Franz Marc, defendiendo la idea de que el arte debía expresar la vida interior del artista y trascender lo material.
+        Su estilo pasó del figurativo hacia la abstracción total, simplificando las formas y buscando una armonía profunda entre geometría y color.
+Clasificó su producción en impresiones (inspiradas en la naturaleza), improvisaciones (emociones espontáneas) y composiciones (estructuras meditadas e intuitivas), con las que sentó las bases del
+arte abstracto moderno. En 1922 fue invitado a enseñar en la escuela de la Bauhaus, donde profundizó en la relación entre líneas, colores y formas geométricas, consolidando un lenguaje plástico universal.
+Tras el cierre de la institución por el nazismo en 1933, se trasladó a Francia, donde continuó pintando hasta su muerte en 1944. Su obra transformó radicalmente el rumbo del arte, mostrando que la pintura
+podía dejar de ser una ventana al mundo exterior para convertirse en un espejo del alma.
+   </p> 
+   <img src="imagenes/jinete.png" alt="Jinete azul" class="obra-img">
+<p class="obra-caption">Jinete azul – Wassily Kandinsky (1903)</p>
+    </div>
+  </div>
+
+<div id="artista4" class="modal1">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('artista4')">&times;</span>
+      <h2>Franz Marc (1880–1916)</h2>
+      <img src="imagenes/Marc.png" alt="Artista 4">
+      <p>
+        Franz Marc, cuyo nombre completo era Franz Moritz Wilhelm Marc, fue uno de los 
+        máximos representantes del expresionismo alemán y figura esencial del grupo Der Blaue Reiter. Hijo de un pintor, 
+        creció en un ambiente artístico y estudió en la Academia de Bellas Artes de Múnich, donde descubrió la obra de Vincent Van Gogh,
+        que lo inspiró profundamente por su intensidad emocional y el poder del color. Convencido de que el arte debía tender un puente
+        entre la experiencia interior y la realidad exterior, Marc desarrolló un lenguaje pictórico propio, caracterizado por colores vibrantes,
+        formas simplificadas y un simbolismo espiritual.
+        Para él, los animales —caballos, ciervos, zorros, cuervos— representaban la pureza y la vitalidad de la naturaleza, en contraste con la
+        corrupción y el egoísmo del ser humano, al que consideraba indigno de retratar. Obras como Caballo azul o El destino de los animales reflejan
+        esta visión, mostrando a los animales como seres cargados de fuerza interior y en unión armónica con el entorno, expresada a través de colores intensos
+        y composiciones geométricas. Junto con Kandinsky y August Macke, fundó en 1911 Der Blaue Reiter, movimiento que buscaba un arte más espiritual y expresivo,
+        alejado de la mera representación material. Sin embargo, su brillante carrera quedó truncada cuando murió joven, en 1916, durante la Primera Guerra Mundial,
+        a los 36 años. A pesar de su breve trayectoria, su legado abrió las puertas a un nuevo modo de entender la pintura, donde el color y la forma eran vehículos de emoción y trascendencia.
+      </p> 
+   <img src="imagenes/caballo.png" alt="Caballo azul" class="obra-img">
+<p class="obra-caption">Caballo azul – Franz Marc (1911)</p>
+    </div>
+  </div>
+
+
+  </main>
+    <!-- Footer -->
+    <div class="main-container">
+  <footer>
+      <p class="frase">“Explorar la emoción humana a través del color, la forma y la intensidad es el alma del expresionismo. Este espacio nace para acercarte a sus artistas, obras y legado.”</p>
+      <p class="creditos">© 2025 Expresionismo Web. Todos los derechos reservados.</p>
+    </footer>
+    </div>
+
+ <!-- Vincular JS -->
+  <script src="js/galeria.js"></script>
+
+
+</body>
+</html>
